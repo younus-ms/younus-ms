@@ -37,7 +37,7 @@ Node and plain JavaScript, Python where it fits, SQLite or a single file, and no
 
 - **[agent-office](https://github.com/younus-ms/agent-office)**: مكتب وكلاء ذكاء اصطناعي يعمل على جهازك. كل وكيل له دور ومحرك ومجلد وذاكرة، والمدير يوزّع عليه المهام حسب المهارات. عشرة مزوّدين للموديلات مع الموديلات المحلية، وحدود استهلاك لكل وكيل، ومستخدمون وخطط ولوجات قابلة للتصدير.
 - **[younis-ai](https://github.com/younus-ms/younis-ai)**: مساعد عربي لأسر أطفال متلازمة داون. أحد عشر بوتًا موضوعيًا يجيب بمصادر موثّقة، وسجل حالات على نمط DS-Connect يحفظ أكوادًا مجهولة للحالات، بلا أسماء ولا أرقام هواتف.
-- **[mushaf](https://github.com/younus-ms/mushaf)**: المصحف المدني كاملًا، ٦٠٤ صفحات في ١٥ سطرًا مضبوطًا، مع التفسير الميسر، ويعمل بدون إنترنت. و**[mushaf-muyassar](https://github.com/younus-ms/mushaf-muyassar)** نسخة المصحف المجوّد الملوّن.
+- **[mushaf](https://github.com/younus-ms/mushaf)**: المصحف المدني كاملًا، ٦٠٤ صفحات في ١٥ سطرًا مضبوطًا، مع التفسير الميسر، ويعمل بدون إنترنت. ونسخة المصحف المجوّد الملوّن في [mushaf-muyassar](https://github.com/younus-ms/mushaf-muyassar).
 - **[mishi](https://github.com/younus-ms/mishi)**: تحليل المشي من فيديو هاتف، والحساب كله على الجهاز. الفيديو لا يخرج من الهاتف. [جرّبه](https://younus-ms.github.io/mishi/)
 - **[minisiem](https://github.com/younus-ms/minisiem)**: تحليل اللوجات وتنبيهات أمنية بخمس عشرة قاعدة كشف مدمجة موسومة بتقنيات MITRE، وقواعد قابلة للتعديل.
 - **[secure-coding](https://github.com/younus-ms/secure-coding)**: منصة تمارين دورة أمن الكود على أربعة أيام: ٤١ تمرينًا و١٥٣ خطوة، ولوحة مدرّب فيها الحضور والدرجات والتصدير إلى CSV.
@@ -46,7 +46,7 @@ Node and plain JavaScript, Python where it fits, SQLite or a single file, and no
   <img src="https://raw.githubusercontent.com/younus-ms/agent-office/main/docs/screenshots/02-office.png" width="840" alt="Agent Office بالعربية: مكتب لكل وكيل، بدوره ومحركه وحالته">
 </p>
 
-وكذلك: **[java-development-lab](https://github.com/younus-ms/java-development-lab)** (٣٥ تحديًا في أخطاء الكود وتسعة معامل موجّهة في ملف HTML واحد يعمل بدون إنترنت)، و**[ziyara](https://github.com/younus-ms/ziyara)** (منصة وسيطة لزيارات الدعم الفني بدفع محتجز داخل المنصة)، و**[africa-atlas](https://github.com/younus-ms/africa-atlas)** و**[egypt-atlas](https://github.com/younus-ms/egypt-atlas)** (أطالس سكانية تفاعلية)، و**[invoice-ar](https://github.com/younus-ms/invoice-ar)** (تطبيق فواتير عربي يعمل بدون إنترنت).
+وكذلك [java-development-lab](https://github.com/younus-ms/java-development-lab) (٣٥ تحديًا في أخطاء الكود وتسعة معامل موجّهة في ملف HTML واحد يعمل بدون إنترنت)، و[ziyara](https://github.com/younus-ms/ziyara) (منصة وسيطة لزيارات الدعم الفني بدفع محتجز داخل المنصة)، و[africa-atlas](https://github.com/younus-ms/africa-atlas) و[egypt-atlas](https://github.com/younus-ms/egypt-atlas) (أطالس سكانية تفاعلية)، و[invoice-ar](https://github.com/younus-ms/invoice-ar) (تطبيق فواتير عربي يعمل بدون إنترنت).
 
 ## طريقة البناء
 
