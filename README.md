@@ -14,6 +14,17 @@ All 131 projects on one page: https://younus-ms.github.io/
 
 **I build Arabic-first tools that run on the device: offline, no account, no server.**
 
+## Start here · ابدأ من هنا
+
+### Apps · تطبيقات
+[agent-office](https://github.com/younus-ms/agent-office) · [younis-ai](https://github.com/younus-ms/younis-ai) · [mishi](https://github.com/younus-ms/mishi)
+
+### Data analyses · تحليلات البيانات
+[nasa-climate-data-resources](https://github.com/younus-ms/nasa-climate-data-resources) · [africa-atlas](https://github.com/younus-ms/africa-atlas)
+
+### Books · كتب
+[mushaf](https://github.com/younus-ms/mushaf)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/younus-ms/agent-office/main/docs/screenshots/12-office-en.png" width="840" alt="Agent Office running locally: one desk per agent, with roles, live state and token budgets">
 </p>
