@@ -14,6 +14,16 @@ All 131 projects on one page: https://younus-ms.github.io/
 
 **I build Arabic-first tools that run on the device: offline, no account, no server.**
 
+## The five entries · المشاريع الخمسة
+
+Five AI agents, each with a live prototype that opens in the browser with nothing to install.
+
+1. **[Qaraa · قراءة](https://github.com/younus-ms/ai-competitions-qaraa)** — a child's reading compared with the text, every difference explained word by word and letter by letter, plus a short home exercise. Offline, no account. Built for the Kuwait Dyslexia Association's AI-in-assessment track and the Create AI Agents competition in Dubai. **[Open it](https://younus-ms.github.io/ai-competitions-qaraa/)**
+2. **[Younis AI · يونس AI](https://github.com/younus-ms/younis-ai-agentic-web)** — an open Arabic assistant for families of children with Down syndrome: 13 health entries and 6 home activities, each with its sources, and an anonymous case registry that stays in the browser. Four agents, with a small model running on the visitor's own device. **[Open it](https://younus-ms.github.io/younis-ai-agentic-web/)**
+3. **[Ziyara · زيارة](https://github.com/younus-ms/ziyara-dispatcher)** — the agent inside Ziyara: one company complaint becomes a diagnosed, matched, priced and documented IT visit, and nothing is dispatched until a person approves the quote. The marketplace it runs inside is [ziyara](https://github.com/younus-ms/ziyara). **[Open it](https://younus-ms.github.io/ziyara-dispatcher/)**
+4. **[Mishi · مِشية](https://github.com/younus-ms/mishi)** — gait analysis from a phone video, computed on the phone. The video never leaves it. **[Open it](https://younus-ms.github.io/mishi/)**
+5. **[Basira · بصيرة](https://github.com/younus-ms/basira)** — a vision screening agent that runs in the phone browser. It screens; it does not diagnose. **[Open it](https://younus-ms.github.io/basira/)**
+
 ## Start here · ابدأ من هنا
 
 ### Apps · تطبيقات
@@ -45,6 +55,20 @@ Also here: **[java-development-lab](https://github.com/younus-ms/java-developmen
 ## How these are built
 
 Node and plain JavaScript, Python where it fits, SQLite or a single file, and no build step where a build step is not needed. Every interface is Arabic and English with a configurable default. Each repository is the real source tree, with a bilingual README and screenshots of the app running. Where an app handles personal data, the data stays on the device or is reduced to anonymous codes.
+
+<div dir="rtl">
+
+## المشاريع الخمسة
+
+خمسة وكلاء ذكاء اصطناعي، ولكل واحد نموذج حي يفتح في المتصفح من غير أي تثبيت.
+
+1. **[قراءة](https://github.com/younus-ms/ai-competitions-qaraa)** — قراءة الطفل تُقارن بالنص، وكل فرق يتشرح كلمة بكلمة وحرف بحرف، مع تمرين قصير للبيت. تعمل بدون إنترنت وبدون حساب، واتعملت لمشاركة الجمعية الكويتية للدسلكسيا ومسابقة Create AI Agents في دبي. **[افتحه](https://younus-ms.github.io/ai-competitions-qaraa/)**
+2. **[يونس AI](https://github.com/younus-ms/younis-ai-agentic-web)** — مساعد عربي مفتوح لأسر أطفال متلازمة داون: ١٣ مدخلًا صحيًا و٦ أنشطة منزلية، كل واحد بمصادره، وسجل حالات مجهول يبقى في المتصفح. أربعة وكلاء، وموديل صغير يشتغل على جهاز الزائر. **[افتحه](https://younus-ms.github.io/younis-ai-agentic-web/)**
+3. **[زيارة](https://github.com/younus-ms/ziyara-dispatcher)** — الوكيل داخل زيارة: شكوى شركة واحدة بتتحول لزيارة فنية متشخّصة ومطابقة ومُسعّرة وموثّقة، ومفيش إرسال لفني قبل موافقة شخص على العرض. والمنصة نفسها في [ziyara](https://github.com/younus-ms/ziyara). **[افتحه](https://younus-ms.github.io/ziyara-dispatcher/)**
+4. **[مِشية](https://github.com/younus-ms/mishi)** — تحليل المشي من فيديو هاتف، والحساب كله على الهاتف. الفيديو لا يخرج منه. **[افتحه](https://younus-ms.github.io/mishi/)**
+5. **[بصيرة](https://github.com/younus-ms/basira)** — وكيل فحص نظر يعمل في متصفح الهاتف. يفحص ولا يشخّص. **[افتحه](https://younus-ms.github.io/basira/)**
+
+</div>
 
 <div dir="rtl">
 
