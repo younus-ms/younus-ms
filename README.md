@@ -16,7 +16,7 @@ All 131 projects on one page: https://younus-ms.github.io/
 
 </div>
 
-## AI projects for social good · مشاريع ذكاء اصطناعي للمجتمع
+## AI agents for people who need them · وكلاء ذكاء اصطناعي لمن يحتاجها
 
 AI agents, each with a live prototype that opens in the browser with nothing to install.
 
